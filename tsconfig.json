@@ -8,7 +8,7 @@
         // Environment Settings
         // See also https://aka.ms/tsconfig/module
         "module": "es6",
-        "target": "es5",
+        "target": "esnext",
         "types": [],
         // For nodejs:
         // "lib": ["esnext"],
@@ -41,7 +41,8 @@
         "isolatedModules": true,
         "noUncheckedSideEffectImports": true,
         "moduleDetection": "force",
-        "moduleResolution": "node",
         "skipLibCheck": true
-    }
+    },
+    "include": ["src/**/*"],
+    "exclude": ["node_modules", "webpack", "eslint.config.js"]
 }
