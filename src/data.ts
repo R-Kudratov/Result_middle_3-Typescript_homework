@@ -10,7 +10,15 @@ import winterAudio from "./assets/sounds/winter.mp3";
 import winterBg from "./assets/winter-bg.jpg";
 import winterIcon from "./assets/icons/cloud-snow.svg";
 
-export const data = [
+export type DataItem = {
+    id: string;
+    label: string;
+    audio: string;
+    background: string;
+    icon: string;
+};
+
+export const data: DataItem[] = [
     {
         id: "rain",
         label: "Дождь",
